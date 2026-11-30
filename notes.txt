@@ -167,6 +167,32 @@ single page applications
         npm install
         npm install react-router-dom@6
 
+API Calls
+*********
+        by using below technologies, we are able to build Backend
+        1) Java
+        2) dotnet
+        3) Python (FastAPI / DJango / Flask)
+        4) Php (Laravel)
+        5) NodeJS
+        ---
+        ---
+        ---
+
+        Reading data from Backend called as GET Request
+        sending / adding new record called as POST Request
+        updating Backend data called as PUT Request
+        updating partial data called as PATCH Request
+        deleting Backend data called as DELETE Request
+
+        "axios" is the library, used to make api calls in React
+        we will download axios library with the help of "npm" tool
+        > npm install axios
+
+        useEffect() is the predefined hook, used to encapsulate API Calls in ReactJS
+        useEffect() hook, will execute after return()
+        useEffect() hook will execute only once
+
 
 
 
