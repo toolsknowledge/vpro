@@ -6,8 +6,9 @@ import Demo from './Demo.jsx'
 import Comp2 from './Comp2.jsx'
 import Master from './Master.jsx'
 import ECommerce from "./ECommerce.jsx"
+import GetEx from './GetEx.jsx'
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <ECommerce />
+    <GetEx />
   </StrictMode>,
 )
