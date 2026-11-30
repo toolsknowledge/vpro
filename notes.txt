@@ -201,5 +201,32 @@ API Calls
 > npm install axios
 
 
+Assignment Questions
 
+1) https://jsonplaceholder.typicode.com/posts
+
+2) https://jsonplaceholder.typicode.com/comments
+
+3) https://jsonplaceholder.typicode.com/albums
+
+4) https://jsonplaceholder.typicode.com/photos
+
+5) https://jsonplaceholder.typicode.com/todos
+
+
+POST
+
+https://jsonplaceholder.typicode.com/posts
+
+ {
+                    method: "POST",
+                    headers: {
+                        "Content-Type": "application/json"
+                    },
+                    body: JSON.stringify({
+                        title: title,
+                        body: body,
+                        userId: 1
+                    })
+                }
 
