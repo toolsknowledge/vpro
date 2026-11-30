@@ -1,0 +1,25 @@
+INFO:     Started server process [30031]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:53356 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53359 - "POST /login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53464 - "OPTIONS /courses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53466 - "OPTIONS /courses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53464 - "GET /courses HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:53466 - "GET /courses HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:53484 - "OPTIONS /login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53484 - "POST /login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53484 - "GET /courses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53487 - "GET /courses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53510 - "OPTIONS /courses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53510 - "POST /courses HTTP/1.1" 201 Created
+INFO:     127.0.0.1:53510 - "GET /courses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54884 - "OPTIONS /courses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54886 - "OPTIONS /courses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54886 - "GET /courses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54884 - "GET /courses HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [30031]

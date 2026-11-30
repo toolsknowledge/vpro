@@ -99,7 +99,7 @@ def login(user:Users):              # abc, abc@123
         # hello --- unreadable (secrete key) (exp) (algorithm)
         token = jwt.encode({"sub":existed_user["username"],
                     "exp":datetime.now(timezone.utc)+timedelta(minutes=30)},
-                    "xxxxx",
+                    "1a4b96fcdbbcde8f871f6e6264826615fb55bc56cb57034954f4cd82d1917aeb",
                     algorithm="HS256")
         return {
             "message" : "login success !!!",
@@ -112,9 +112,43 @@ def login(user:Users):              # abc, abc@123
 
 
 
+# Authentication
+# JWT Authentication (JSON Web Token)
+# Token Based Authentication
+security = HTTPBearer()
+def get_current_user(credentials: HTTPAuthorizationCredentials = Depends(security)):
+    token = credentials.credentials
+    try:
+        payload = jwt.decode(
+            token,
+            "1a4b96fcdbbcde8f871f6e6264826615fb55bc56cb57034954f4cd82d1917aeb",
+            algorithms=["HS256"]
+        )
+        username = payload.get("sub")
+        if not username:
+            raise HTTPException(
+                status_code=401,
+                detail="Invalid Token : username missing"
+            )
+    except jwt.ExpiredSignatureError:
+        raise HTTPException(status_code=401, detail="Token Expired.please login again")
+    except jwt.InvalidTokenError as e:
+        raise HTTPException(status_code=401,
+                            detail=f"Invalid Token {str(e)}")
+
+    user = users.find_one({"username":username})
+
+    if user is None:
+        raise HTTPException(
+            status_code=401,
+            detail="User not found"
+        )
+    return user
+
+
 # post
 @app.post("/students",status_code=201)
-def create_student(student:Students):
+def create_student(student:Students,_:dict=Depends(get_current_user)):
     try:
         res = collection.insert_one(student.model_dump()) 
         print(res) 
@@ -127,13 +161,13 @@ def create_student(student:Students):
 
 # get request
 @app.get("/students")
-def get_students():
+def get_students(_:dict=Depends(get_current_user)):
     records = collection.find()
     return [format_student(record) for record in records]
 
 
 @app.get("/students/{student_id}")
-def get_studentbyid(student_id:str):
+def get_studentbyid(student_id:str,current_user:dict=Depends(get_current_user)):
     if not ObjectId.is_valid(student_id):
         raise HTTPException(status_code=404,detail="Invalid Object ID")
     record = collection.find_one({"_id":ObjectId(student_id)})
@@ -163,6 +197,22 @@ def student_delete(student_id:str):
             raise HTTPException(status_code=404,detail="Student Not Existed")
     
     return {"message":"record deleted successfully !!!"}
+
+
+# insert_one()
+# update_one()
+# delete_one()
+# find()
+# find_one()
+
+# MongoClient
+# jwt
+
+# validate (SECRETE_KEY, Algorithms)
+
+# swagger - fastapi (SERVER_TOKEN = shjdfaFDJafdfdfKFK)
+
+
 
 
 
