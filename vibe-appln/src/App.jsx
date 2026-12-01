@@ -1,7 +1,7 @@
-import Basic from './components/Basic'
+import VibeAPI from './components/VibeAPI'
 
 function App() {
-  return <Basic />
+  return <VibeAPI />
 }
 
 export default App
