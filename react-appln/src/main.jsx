@@ -7,8 +7,9 @@ import Comp2 from './Comp2.jsx'
 import Master from './Master.jsx'
 import ECommerce from "./ECommerce.jsx"
 import GetEx from './GetEx.jsx'
+import Login from './Login.jsx'
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <GetEx />
+    <Login />
   </StrictMode>,
 )
