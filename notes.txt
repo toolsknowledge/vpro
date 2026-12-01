@@ -247,3 +247,16 @@ https://reqres.in/api/register
   "password": "pistol"
 }
 
+
+PUT (updating the data)
+***********************
+
+https://dummyjson.com/users/1
+
+{
+  "firstName": "xxxx",
+  "lastName": "xxxx",
+  "age": xxx,
+  "email": "xxxxxxx"
+}
+

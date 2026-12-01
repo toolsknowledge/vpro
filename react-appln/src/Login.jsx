@@ -6,7 +6,9 @@ const Login = ()=>{
     const upwd = useRef(null)
     const [res,setRes] = useState({})
     const login_fn = async ()=>{
-        const {data} = await axios.post("https://dummyjson.com/auth/login",{"username":uname.current.value,"password":upwd.current.value})
+        const {data} = await axios.post("https://dummyjson.com/auth/login",
+                                            {"username":uname.current.value,
+                                             "password":upwd.current.value})
         setRes(data)
     }
 
