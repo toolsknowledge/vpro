@@ -9,8 +9,9 @@ import ECommerce from "./ECommerce.jsx"
 import GetEx from './GetEx.jsx'
 import Login from './Login.jsx'
 import PutEx from './PutEx.jsx'
+import DeleteEx from './DeleteEx.jsx'
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <PutEx />
+    <DeleteEx />
   </StrictMode>,
 )
