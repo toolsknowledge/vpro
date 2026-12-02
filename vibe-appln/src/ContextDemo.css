@@ -1,0 +1,20 @@
+.ctx-app { min-height: 100vh; padding: 24px; text-align: left; background: #f4f6fb; color: #1f2937; transition: .3s; box-sizing: border-box; }
+.ctx-app.ctx-dark { background: #111827; color: #f3f4f6; }
+.ctx-app h1 { text-align: center; margin: 0 0 8px; }
+.ctx-app > .ctx-hint { text-align: center; }
+.ctx-steps { max-width: 700px; margin: 12px auto 24px; padding: 10px 14px; background: #fff7d6; color: #5b4a00; border-radius: 8px; text-align: center; }
+.ctx-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; max-width: 1000px; margin: 0 auto; }
+.ctx-box { background: #fff; color: #1f2937; padding: 16px; border-radius: 12px; box-shadow: 0 2px 8px #0002; }
+.ctx-dark .ctx-box { background: #1f2937; color: #f3f4f6; }
+.ctx-box h2 { font-size: 18px; margin: 0 0 10px; }
+.ctx-badge { font-size: 12px; background: #6366f1; color: #fff; padding: 2px 8px; border-radius: 99px; margin-left: 6px; vertical-align: middle; }
+.ctx-value { font-size: 22px; font-weight: 700; color: #4f46e5; margin: 8px 0; word-break: break-word; }
+.ctx-dark .ctx-value { color: #a5b4fc; }
+.ctx-hint { font-size: 13px; opacity: .75; }
+.ctx-box input { padding: 6px 8px; margin: 4px 4px 4px 0; border: 1px solid #9ca3af; border-radius: 6px; max-width: 100%; box-sizing: border-box; }
+.ctx-box button { padding: 6px 12px; margin: 4px 4px 4px 0; border: 0; border-radius: 6px; background: #4f46e5; color: #fff; cursor: pointer; }
+.ctx-box button:hover { background: #4338ca; }
+.ctx-box button.ctx-small { padding: 0 6px; background: #ef4444; }
+.ctx-box ul { padding-left: 20px; margin: 4px 0 8px; }
+.ctx-summary { grid-column: 1 / -1; }
+.ctx-summary pre { margin: 0; background: #0001; padding: 10px; border-radius: 8px; overflow: auto; }

@@ -10,8 +10,9 @@ import GetEx from './GetEx.jsx'
 import Login from './Login.jsx'
 import PutEx from './PutEx.jsx'
 import DeleteEx from './DeleteEx.jsx'
+import Comp1 from './Comp1.jsx'
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <DeleteEx />
+    <Comp1 />
   </StrictMode>,
 )
