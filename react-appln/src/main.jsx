@@ -11,8 +11,10 @@ import Login from './Login.jsx'
 import PutEx from './PutEx.jsx'
 import DeleteEx from './DeleteEx.jsx'
 import Comp1 from './Comp1.jsx'
+import UseMemoHook from './useMemoHook.jsx'
+import DemoEx from './DemoEx.jsx'
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <Comp1 />
+    <UseMemoHook />
   </StrictMode>,
 )
