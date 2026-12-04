@@ -1,0 +1,60 @@
+1) what is LLM
+
+2) different LLMS are availble in market
+
+3) embeddings/vectors
+
+4) how to generate embeddings (hugging face)
+
+5) keyword search (structured databases) (oracle,mysql,sqlserver)
+
+6) semantic search (similarity search) (vectordbs, chromadb, pinecone,faiss.....)
+
+7) metadata search
+
+8) vectordbs
+        1) chromadb
+        2) FAISS
+        3) pinecone (cloud database)
+        4) pgvector (agent development)
+
+chromadb
+********
+    - vectordb
+    - semantic search / similarity search
+    - open source
+    - accuracy is modarate
+    - POC / Prototype / Small
+    - ID
+      documents
+      embeddings
+      metadata
+    - CRUD operations
+            C - Create
+            R - Read
+            U - Update
+            D - Delete
+
+
+chromadb operations
+*******************
+
+1) create chromadb folder
+        vpro
+            vectordb
+                chromadb
+
+2) download libraries
+    chromadb                        -- connect to chromadb
+    sentence-transformers           -- create embeddings/vectors
+
+    vpro
+        vectordb
+            chromadb
+                requirements.txt
+
+    python -m venv venv
+    source venv/bin/activate (mac)
+    venv\Scripts\activate
+    pip install -r requirements.txt
+
