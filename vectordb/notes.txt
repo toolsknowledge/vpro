@@ -58,3 +58,25 @@ chromadb operations
     venv\Scripts\activate
     pip install -r requirements.txt
 
+
+
+FAISS
+*****
+    Facebook AI similarity search
+
+    search particular record out of millions of records
+
+    META
+
+    stores only embeddings
+
+Step 1.
+    create directory
+
+    vectordb
+            faiss
+                requirements.txt
+
+    faiss-cpu 
+    sentence-transformers 
+    numpy
