@@ -295,4 +295,16 @@ able to understand concept eazily
 develop student friendly application 
 
 
+Latest BootStrap
+****************
+1) npm install bootstrap@6.0.0-alpha.2
+
+2) add into main.jsx file
+        import 'bootstrap/dist/css/bootstrap.min.css'
+
+3) create BootStrap.jsx component
+        https://getbootstrap.com/docs/6.0/components/card/
+
+
+
 
