@@ -80,3 +80,28 @@ Step 1.
     faiss-cpu 
     sentence-transformers 
     numpy
+
+pinecone
+********
+    cloud environment
+    suitable for production ready application
+    pinecone supports embeddings also
+
+
+Step 1.
+    download libraries
+
+    1) pinecone
+    2) sentence-transformers
+    3) python-dotenv
+
+    pinecone python-dotenv sentence-transformers
+
+Step 2.
+    left pane:
+            database
+                index
+                    create index
+    index-name : student-knowledge
+    dimension : 384 (edit chunk text)
+    api-key : pcsk_5bh9fX_NMfcf7xuT1SZuCA9hoAhHu86XiFz7nEjRxiVxzGTsV6iSgvztZAKWRUCNwDQ9UF
