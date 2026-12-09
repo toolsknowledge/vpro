@@ -1,0 +1,74 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [7 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Length 2892 >>
+stream
+0.976 0.451 0.086 rg 0 808 595 34 re f
+BT /F2 10 Tf 1 1 1 rg 54 820 Td (VPro Skills EduTech  |  MongoDB Notes) Tj ET
+BT /F1 9 Tf 0.5 0.5 0.55 rg 54 28 Td (Page 1   -   Learning material for enrolled students) Tj ET
+BT /F2 24 Tf 0.11 0.11 0.13 rg 54 772 Td (MongoDB Notes) Tj ET
+BT /F1 12 Tf 0.38 0.39 0.44 rg 54 748 Td (Module 5 - MongoDB  |  Quick reference) Tj ET
+BT /F2 15 Tf 0.92 0.42 0.04 rg 54 718 Td (1. Documents and collections) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 54 696 Td (MongoDB stores data as flexible JSON-like \(BSON\) documents grouped in collections) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 54 680 Td (instead of rows and tables.) Tj ET
+BT /F2 15 Tf 0.92 0.42 0.04 rg 54 648 Td (2. CRUD) Tj ET
+0.95 0.95 0.96 rg 54 564 487 70 re f
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 618 Td (db.students.insertOne\({ name: "Mahesh", course: "FDE" }\)) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 604 Td (db.students.find\({ course: "FDE" }\)) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 590 Td (db.students.updateOne\({ name: "Mahesh" }, { $set: { progress: 65 } }\)) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 576 Td (db.students.deleteOne\({ name: "Mahesh" }\)) Tj ET
+BT /F2 15 Tf 0.92 0.42 0.04 rg 54 544 Td (3. Query operators) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 60 522 Td (-  Comparison: $eq, $gt, $gte, $lt, $in, $ne.) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 60 506 Td (-  Logical: $and, $or, $not.) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 60 490 Td (-  Update: $set, $inc, $push, $pull.) Tj ET
+BT /F2 15 Tf 0.92 0.42 0.04 rg 54 462 Td (4. Aggregation) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 54 440 Td (The aggregation pipeline transforms documents through stages such as $match, $group,) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 54 424 Td ($sort and $project.) Tj ET
+0.95 0.95 0.96 rg 54 342 487 70 re f
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 396 Td (db.attempts.aggregate\([) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 382 Td (  { $match: { passed: true } },) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 368 Td (  { $group: { _id: "$quizId", avg: { $avg: "$percentage" } } }) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 354 Td (]\)) Tj ET
+BT /F2 15 Tf 0.92 0.42 0.04 rg 54 322 Td (5. Mongoose and indexes) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 60 300 Td (-  Mongoose adds schemas, validation and middleware on top of MongoDB.) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 60 284 Td (-  Indexes speed up queries; create them on fields you filter or sort by.) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 60 268 Td (-  Use populate\(\) to resolve references between collections.) Tj ET
+0.95 0.95 0.96 rg 54 190 487 70 re f
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 244 Td (const studentSchema = new Schema\({) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 230 Td (  name: { type: String, required: true },) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 216 Td (  email: { type: String, unique: true },) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 202 Td (}\);) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 6 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000000260 00000 n 
+0000000328 00000 n 
+0000003272 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+3418
+%%EOF

@@ -1,0 +1,103 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [7 0 R 9 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Length 3339 >>
+stream
+0.976 0.451 0.086 rg 0 808 595 34 re f
+BT /F2 10 Tf 1 1 1 rg 54 820 Td (VPro Skills EduTech  |  JavaScript Interview Questions) Tj ET
+BT /F1 9 Tf 0.5 0.5 0.55 rg 54 28 Td (Page 1   -   Learning material for enrolled students) Tj ET
+BT /F2 24 Tf 0.11 0.11 0.13 rg 54 772 Td (JavaScript Interview Questions) Tj ET
+BT /F1 12 Tf 0.38 0.39 0.44 rg 54 748 Td (Module 2 - JavaScript  |  Questions with concise answers) Tj ET
+BT /F2 15 Tf 0.92 0.42 0.04 rg 54 718 Td (Q1. var vs let vs const?) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 54 696 Td (var is function scoped and hoisted with undefined. let and const are block scoped and) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 54 680 Td (live in the temporal dead zone until declared. const prevents re-assignment, not) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 54 664 Td (mutation.) Tj ET
+BT /F2 15 Tf 0.92 0.42 0.04 rg 54 632 Td (Q2. What is a closure?) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 54 610 Td (A closure is a function that remembers the variables of its outer scope even after the) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 54 594 Td (outer function has returned. Common uses: data privacy, factories and memoization.) Tj ET
+0.95 0.95 0.96 rg 54 470 487 112 re f
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 566 Td (function counter\(\) {) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 552 Td (  let n = 0;) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 538 Td (  return \(\) => ++n;) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 524 Td (}) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 510 Td (const next = counter\(\);) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 496 Td (next\(\); // 1) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 482 Td (next\(\); // 2) Tj ET
+BT /F2 15 Tf 0.92 0.42 0.04 rg 54 450 Td (Q3. == vs ===?) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 54 428 Td (== performs type coercion before comparing; === compares value and type. Prefer === to) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 54 412 Td (avoid surprises such as 0 == "0".) Tj ET
+BT /F2 15 Tf 0.92 0.42 0.04 rg 54 380 Td (Q4. Explain the event loop.) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 54 358 Td (JavaScript is single threaded. Synchronous code runs on the call stack; async callbacks) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 54 342 Td (wait in queues. Microtasks \(promises\) run before macrotasks \(setTimeout\) once the stack) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 54 326 Td (is empty.) Tj ET
+BT /F2 15 Tf 0.92 0.42 0.04 rg 54 294 Td (Q5. Promises and async/await) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 54 272 Td (A promise represents a future value with states pending, fulfilled or rejected.) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 54 256 Td (async/await is syntax sugar over promises that makes asynchronous code read top to) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 54 240 Td (bottom.) Tj ET
+0.95 0.95 0.96 rg 54 102 487 126 re f
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 212 Td (async function load\(\) {) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 198 Td (  try {) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 184 Td (    const res = await fetch\("/api/courses"\);) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 170 Td (    return await res.json\(\);) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 156 Td (  } catch \(err\) {) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 142 Td (    console.error\(err\);) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 128 Td (  }) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 114 Td (}) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 6 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> >>
+endobj
+8 0 obj
+<< /Length 1309 >>
+stream
+0.976 0.451 0.086 rg 0 808 595 34 re f
+BT /F2 10 Tf 1 1 1 rg 54 820 Td (VPro Skills EduTech  |  JavaScript Interview Questions) Tj ET
+BT /F1 9 Tf 0.5 0.5 0.55 rg 54 28 Td (Page 2   -   Learning material for enrolled students) Tj ET
+BT /F2 15 Tf 0.92 0.42 0.04 rg 54 772 Td (Q6. map vs forEach vs reduce) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 60 750 Td (-  forEach runs a callback for side effects and returns undefined.) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 60 734 Td (-  map returns a new array of transformed items.) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 60 718 Td (-  reduce folds an array into a single value.) Tj ET
+BT /F2 15 Tf 0.92 0.42 0.04 rg 54 690 Td (Q7. What is this?) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 54 668 Td (this depends on how a function is called: method call -> the object, plain call ->) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 54 652 Td (undefined in strict mode, arrow function -> lexical this, new -> the new instance. call,) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 54 636 Td (apply and bind set it explicitly.) Tj ET
+BT /F2 15 Tf 0.92 0.42 0.04 rg 54 604 Td (Q8. Shallow vs deep copy) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 54 582 Td (Spread and Object.assign copy one level. Use structuredClone\(obj\) for a deep copy of) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 54 566 Td (plain data.) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 8 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> >>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000000334 00000 n 
+0000003725 00000 n 
+0000003871 00000 n 
+0000005232 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+5378
+%%EOF

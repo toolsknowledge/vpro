@@ -1,0 +1,68 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [7 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Length 2609 >>
+stream
+0.976 0.451 0.086 rg 0 808 595 34 re f
+BT /F2 10 Tf 1 1 1 rg 54 820 Td (VPro Skills EduTech  |  NodeJS Notes) Tj ET
+BT /F1 9 Tf 0.5 0.5 0.55 rg 54 28 Td (Page 1   -   Learning material for enrolled students) Tj ET
+BT /F2 24 Tf 0.11 0.11 0.13 rg 54 772 Td (NodeJS Notes) Tj ET
+BT /F1 12 Tf 0.38 0.39 0.44 rg 54 748 Td (Module 4 - NodeJS & ExpressJS  |  Quick reference) Tj ET
+BT /F2 15 Tf 0.92 0.42 0.04 rg 54 718 Td (1. What is Node.js?) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 54 696 Td (Node.js is a JavaScript runtime built on Chrome V8. It uses an event-driven,) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 54 680 Td (non-blocking I/O model, which makes it great for APIs and real-time apps.) Tj ET
+BT /F2 15 Tf 0.92 0.42 0.04 rg 54 648 Td (2. Modules and NPM) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 60 626 Td (-  CommonJS: require\(\) / module.exports. ES modules: import / export.) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 60 610 Td (-  npm init -y creates package.json; npm install adds dependencies.) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 60 594 Td (-  Core modules: fs, path, http, os, events.) Tj ET
+BT /F2 15 Tf 0.92 0.42 0.04 rg 54 566 Td (3. A minimal Express server) Tj ET
+0.95 0.95 0.96 rg 54 440 487 112 re f
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 536 Td (import express from "express";) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 522 Td (const app = express\(\);) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 508 Td (app.use\(express.json\(\)\);) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 494 Td () Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 480 Td (app.get\("/api/health", \(req, res\) => res.json\({ ok: true }\)\);) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 466 Td () Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 452 Td (app.listen\(5000, \(\) => console.log\("Server running"\)\);) Tj ET
+BT /F2 15 Tf 0.92 0.42 0.04 rg 54 420 Td (4. Middleware) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 54 398 Td (Middleware are functions with access to req, res and next. They handle logging, parsing,) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 54 382 Td (authentication and errors. Error handlers take four arguments \(err, req, res, next\).) Tj ET
+BT /F2 15 Tf 0.92 0.42 0.04 rg 54 350 Td (5. REST API design) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 60 328 Td (-  Use nouns for resources: /api/students, /api/students/:id.) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 60 312 Td (-  GET read, POST create, PUT/PATCH update, DELETE remove.) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 60 296 Td (-  Return correct status codes: 200, 201, 400, 401, 404, 500.) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 60 280 Td (-  Protect private routes with JWT and validate all input.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 6 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000000260 00000 n 
+0000000328 00000 n 
+0000002989 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+3135
+%%EOF

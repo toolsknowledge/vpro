@@ -1,0 +1,82 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [7 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Length 3379 >>
+stream
+0.976 0.451 0.086 rg 0 808 595 34 re f
+BT /F2 10 Tf 1 1 1 rg 54 820 Td (VPro Skills EduTech  |  CSS Complete Notes) Tj ET
+BT /F1 9 Tf 0.5 0.5 0.55 rg 54 28 Td (Page 1   -   Learning material for enrolled students) Tj ET
+BT /F2 24 Tf 0.11 0.11 0.13 rg 54 772 Td (CSS Complete Notes) Tj ET
+BT /F1 12 Tf 0.38 0.39 0.44 rg 54 748 Td (Module 1 - HTML & CSS  |  Styling the web) Tj ET
+BT /F2 15 Tf 0.92 0.42 0.04 rg 54 718 Td (1. Selectors and specificity) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 54 696 Td (Selectors choose which elements a rule applies to. When rules conflict, the more) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 54 680 Td (specific selector wins: inline > id > class/attribute/pseudo-class > element.) Tj ET
+0.95 0.95 0.96 rg 54 598 487 70 re f
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 652 Td (p { color: #383840; }) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 638 Td (.card { border-radius: 16px; }) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 624 Td (#hero h1 { font-size: 2rem; }) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 610 Td (a:hover { color: #f97316; }) Tj ET
+BT /F2 15 Tf 0.92 0.42 0.04 rg 54 578 Td (2. The box model) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 60 556 Td (-  Every element is a box: content, padding, border, margin.) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 60 540 Td (-  Use box-sizing: border-box so width includes padding and border.) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 60 524 Td (-  Margins between vertical siblings can collapse.) Tj ET
+BT /F2 15 Tf 0.92 0.42 0.04 rg 54 496 Td (3. Flexbox) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 54 474 Td (Flexbox lays out items in one dimension. justify-content aligns on the main axis;) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 54 458 Td (align-items on the cross axis.) Tj ET
+0.95 0.95 0.96 rg 54 348 487 98 re f
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 430 Td (.row {) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 416 Td (  display: flex;) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 402 Td (  justify-content: space-between;) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 388 Td (  align-items: center;) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 374 Td (  gap: 16px;) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 360 Td (}) Tj ET
+BT /F2 15 Tf 0.92 0.42 0.04 rg 54 328 Td (4. CSS Grid) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 54 306 Td (Grid is a two-dimensional layout system - perfect for page layouts and card galleries.) Tj ET
+0.95 0.95 0.96 rg 54 210 487 84 re f
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 278 Td (.gallery {) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 264 Td (  display: grid;) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 250 Td (  grid-template-columns: repeat\(auto-fit, minmax\(240px, 1fr\)\);) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 236 Td (  gap: 24px;) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 222 Td (}) Tj ET
+BT /F2 15 Tf 0.92 0.42 0.04 rg 54 190 Td (5. Responsive design) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 60 168 Td (-  Design mobile first; enhance with min-width media queries.) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 60 152 Td (-  Use relative units \(rem, %, vw\) and fluid images \(max-width: 100%\).) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 60 136 Td (-  Test at 360px, 768px, 1024px and 1440px.) Tj ET
+0.95 0.95 0.96 rg 54 72 487 56 re f
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 112 Td (@media \(min-width: 768px\) {) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 98 Td (  .sidebar { display: block; }) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 84 Td (}) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 6 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000000260 00000 n 
+0000000328 00000 n 
+0000003759 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+3905
+%%EOF

@@ -1,0 +1,80 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [7 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Length 3364 >>
+stream
+0.976 0.451 0.086 rg 0 808 595 34 re f
+BT /F2 10 Tf 1 1 1 rg 54 820 Td (VPro Skills EduTech  |  ReactJS Notes) Tj ET
+BT /F1 9 Tf 0.5 0.5 0.55 rg 54 28 Td (Page 1   -   Learning material for enrolled students) Tj ET
+BT /F2 24 Tf 0.11 0.11 0.13 rg 54 772 Td (ReactJS Notes) Tj ET
+BT /F1 12 Tf 0.38 0.39 0.44 rg 54 748 Td (Module 3 - ReactJS  |  Quick reference) Tj ET
+BT /F2 15 Tf 0.92 0.42 0.04 rg 54 718 Td (1. Components and JSX) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 54 696 Td (React apps are trees of components - functions that return JSX. Component names start) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 54 680 Td (with a capital letter.) Tj ET
+0.95 0.95 0.96 rg 54 612 487 56 re f
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 652 Td (function Welcome\({ name }\) {) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 638 Td (  return <h1>Hello, {name}!</h1>;) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 624 Td (}) Tj ET
+BT /F2 15 Tf 0.92 0.42 0.04 rg 54 592 Td (2. Props and state) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 60 570 Td (-  Props are read-only inputs passed from the parent.) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 60 554 Td (-  State is data owned by a component; updating it triggers a re-render.) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 60 538 Td (-  Lift state up to the nearest common ancestor to share it.) Tj ET
+0.95 0.95 0.96 rg 54 488 487 42 re f
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 514 Td (const [count, setCount] = useState\(0\);) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 500 Td (<button onClick={\(\) => setCount\(c => c + 1\)}>{count}</button>) Tj ET
+BT /F2 15 Tf 0.92 0.42 0.04 rg 54 468 Td (3. Hooks) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 60 446 Td (-  useState - local state.) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 60 430 Td (-  useEffect - side effects such as fetching; return a cleanup function.) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 60 414 Td (-  useRef - mutable value or DOM reference that does not re-render.) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 60 398 Td (-  useMemo / useCallback - memoize values and functions.) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 60 382 Td (-  useContext - read shared values without prop drilling.) Tj ET
+0.95 0.95 0.96 rg 54 304 487 70 re f
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 358 Td (useEffect\(\(\) => {) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 344 Td (  const id = setInterval\(tick, 1000\);) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 330 Td (  return \(\) => clearInterval\(id\);) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 316 Td (}, []\);) Tj ET
+BT /F2 15 Tf 0.92 0.42 0.04 rg 54 284 Td (4. Lists and keys) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 54 262 Td (Render lists with map and give each item a stable, unique key \(an id - not the array) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 54 246 Td (index when the list can change\).) Tj ET
+BT /F2 15 Tf 0.92 0.42 0.04 rg 54 214 Td (5. Routing) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 54 192 Td (React Router maps URLs to components with Routes and Route, and navigates using Link,) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 54 176 Td (NavLink and useNavigate.) Tj ET
+0.95 0.95 0.96 rg 54 94 487 70 re f
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 148 Td (<Routes>) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 134 Td (  <Route path="/" element={<Home />} />) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 120 Td (  <Route path="/courses/:id" element={<Course />} />) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 106 Td (</Routes>) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 6 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000000260 00000 n 
+0000000328 00000 n 
+0000003744 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+3890
+%%EOF

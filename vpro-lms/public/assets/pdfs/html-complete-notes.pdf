@@ -1,0 +1,78 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [7 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Length 3477 >>
+stream
+0.976 0.451 0.086 rg 0 808 595 34 re f
+BT /F2 10 Tf 1 1 1 rg 54 820 Td (VPro Skills EduTech  |  HTML Complete Notes) Tj ET
+BT /F1 9 Tf 0.5 0.5 0.55 rg 54 28 Td (Page 1   -   Learning material for enrolled students) Tj ET
+BT /F2 24 Tf 0.11 0.11 0.13 rg 54 772 Td (HTML Complete Notes) Tj ET
+BT /F1 12 Tf 0.38 0.39 0.44 rg 54 748 Td (Module 1 - HTML & CSS  |  Structure of the web) Tj ET
+BT /F2 15 Tf 0.92 0.42 0.04 rg 54 718 Td (1. What is HTML?) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 54 696 Td (HTML \(Hyper Text Markup Language\) describes the structure of a web page using elements) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 54 680 Td (written as tags. Browsers read the markup and build the Document Object Model \(DOM\).) Tj ET
+0.95 0.95 0.96 rg 54 584 487 84 re f
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 652 Td (<!DOCTYPE html>) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 638 Td (<html lang="en">) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 624 Td (  <head><meta charset="UTF-8" /><title>My Page</title></head>) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 610 Td (  <body><h1>Hello, VPro!</h1></body>) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 596 Td (</html>) Tj ET
+BT /F2 15 Tf 0.92 0.42 0.04 rg 54 564 Td (2. Common elements) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 60 542 Td (-  Headings h1-h6 define the document outline; use one h1 per page.) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 60 526 Td (-  p, span, strong, em for text; a for links; img for images \(always add alt\).) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 60 510 Td (-  ul/ol/li for lists; table, tr, th, td for tabular data.) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 60 494 Td (-  div and span are generic containers with no meaning.) Tj ET
+BT /F2 15 Tf 0.92 0.42 0.04 rg 54 466 Td (3. Forms) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 54 444 Td (Forms collect user input. Every input needs a label for accessibility, and the type) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 54 428 Td (attribute enables built-in validation.) Tj ET
+0.95 0.95 0.96 rg 54 318 487 98 re f
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 400 Td (<form action="/signup" method="post">) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 386 Td (  <label for="email">Email</label>) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 372 Td (  <input id="email" type="email" required />) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 358 Td (  <select name="course"><option>FDE</option></select>) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 344 Td (  <button type="submit">Register</button>) Tj ET
+BT /F3 9.5 Tf 0.15 0.15 0.2 rg 64 330 Td (</form>) Tj ET
+BT /F2 15 Tf 0.92 0.42 0.04 rg 54 298 Td (4. Semantic HTML) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 54 276 Td (Semantic elements describe their purpose and improve SEO and accessibility.) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 60 256 Td (-  header, nav, main, section, article, aside, footer) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 60 240 Td (-  Use button for actions and a for navigation.) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 60 224 Td (-  Provide landmarks so screen-reader users can jump around.) Tj ET
+BT /F2 15 Tf 0.92 0.42 0.04 rg 54 196 Td (5. Best practices) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 60 174 Td (-  Keep markup valid and properly indented.) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 60 158 Td (-  Use lowercase tag names and quote attribute values.) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 60 142 Td (-  Add alt text, labels and sensible heading order.) Tj ET
+BT /F1 11 Tf 0.16 0.16 0.19 rg 60 126 Td (-  Never use tables for layout - use CSS Flexbox/Grid.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 6 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000000260 00000 n 
+0000000328 00000 n 
+0000003857 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+4003
+%%EOF
