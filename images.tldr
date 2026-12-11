@@ -2253,6 +2253,72 @@
 			"typeName": "shape"
 		},
 		{
+			"x": 1971.5429160992323,
+			"y": 2447.568259252444,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:dtK08843EcHmVgJjQeeZn",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 130.6028594970703,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "langchain"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "langgraph"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "langfuse"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:u3WfPBdW3By5HdxP_5A2X",
+			"index": "aODUe",
+			"typeName": "shape"
+		},
+		{
 			"x": 166.25433349609375,
 			"y": 165.44595336914062,
 			"rotation": 0,
@@ -2469,12 +2535,12 @@
 			"typeName": "shape"
 		},
 		{
-			"editingShapeId": "shape:b-R58X_kfzE9P8aQh4Ezk",
+			"editingShapeId": "shape:hA5lKxJHDFInK1gkcrUdP",
 			"croppingShapeId": null,
 			"selectedShapeIds": [
-				"shape:b-R58X_kfzE9P8aQh4Ezk"
+				"shape:hA5lKxJHDFInK1gkcrUdP"
 			],
-			"hoveredShapeId": "shape:b-R58X_kfzE9P8aQh4Ezk",
+			"hoveredShapeId": "shape:hA5lKxJHDFInK1gkcrUdP",
 			"erasingShapeIds": [],
 			"hintingShapeIds": [],
 			"focusedGroupId": null,
@@ -2715,6 +2781,48 @@
 			},
 			"parentId": "page:dBSsp2_aRb-rkCVPjxbbu",
 			"index": "a6Ule",
+			"typeName": "shape"
+		},
+		{
+			"x": 585.195271280077,
+			"y": 785.25387190448,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:voOyED5GFVrYC-jEl-Qmk",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 135.23828125,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Agentic AI"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:u3WfPBdW3By5HdxP_5A2X",
+			"index": "aCkaE",
 			"typeName": "shape"
 		},
 		{
@@ -3576,6 +3684,77 @@
 			"name": "Page 2",
 			"index": "a2Txj",
 			"typeName": "page"
+		},
+		{
+			"x": 1405.2864024837822,
+			"y": 3311.367048376153,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:cvU3dv0uyCwdEAzPHenJI",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 485.4400939941406,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "2) download and install VSCode"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"marks": [
+										{
+											"type": "link",
+											"attrs": {
+												"href": "https://code.visualstudio.com/download",
+												"target": "_blank",
+												"rel": "noopener noreferrer nofollow",
+												"class": null
+											}
+										}
+									],
+									"text": "https://code.visualstudio.com/download"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:u3WfPBdW3By5HdxP_5A2X",
+			"index": "aUvN2",
+			"typeName": "shape"
 		},
 		{
 			"x": 289.31748362713415,
@@ -5038,6 +5217,84 @@
 			"typeName": "shape"
 		},
 		{
+			"x": 1421.2304116553737,
+			"y": 2798.372283869332,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:a3XDWo1fYU2Tdyem683pG",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 271.60546875,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "pip install numpy"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "pip install pandas"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "pip install scikit-learn"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:u3WfPBdW3By5HdxP_5A2X",
+			"index": "aQfFA",
+			"typeName": "shape"
+		},
+		{
 			"x": 327.1647005677265,
 			"y": 8858.528296637282,
 			"rotation": 0,
@@ -5638,9 +5895,9 @@
 			"typeName": "binding"
 		},
 		{
-			"x": -341.6666530900539,
-			"y": -30.833332108126825,
-			"z": 1,
+			"x": -1171.7339707793624,
+			"y": -3381.939483666558,
+			"z": 0.9196582803540557,
 			"meta": {},
 			"id": "camera:page:u3WfPBdW3By5HdxP_5A2X",
 			"typeName": "camera"
@@ -7484,6 +7741,114 @@
 			"typeName": "shape"
 		},
 		{
+			"x": 493.19009595447176,
+			"y": 2003.4341650538995,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:wLgdwb70tbZYtMEXWctjv",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 431.13018798828125,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "High Level Programming Language"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "ML"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Web Appln"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Mobile Appln"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Embedding System Appln"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Test Suits"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:u3WfPBdW3By5HdxP_5A2X",
+			"index": "aH37M",
+			"typeName": "shape"
+		},
+		{
 			"x": 1142.0301196508944,
 			"y": 1178.5427000610948,
 			"rotation": 0,
@@ -7513,6 +7878,60 @@
 			},
 			"parentId": "page:dBSsp2_aRb-rkCVPjxbbu",
 			"index": "ab06z",
+			"typeName": "shape"
+		},
+		{
+			"x": 1418.995188146622,
+			"y": 3470.8467712119677,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:dAoAKQ6l9x-9I6LuCo7Ou",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 282.67315673828125,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "3) enable AutoSave"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "\t\t\t\tFile —> AutoSave"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:u3WfPBdW3By5HdxP_5A2X",
+			"index": "aVCnI",
 			"typeName": "shape"
 		},
 		{
@@ -7801,6 +8220,102 @@
 			},
 			"parentId": "page:1kXX_XvTO5_3W7A1x55Hv",
 			"index": "aIFuv",
+			"typeName": "shape"
+		},
+		{
+			"x": 1383.502067132319,
+			"y": 3588.2335526035886,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:hA5lKxJHDFInK1gkcrUdP",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 504.37890625,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "4) install CladeCode plugin"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Extensions —> "
+								},
+								{
+									"type": "text",
+									"marks": [
+										{
+											"type": "bold"
+										}
+									],
+									"text": "Claude Code for VS Code"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"marks": [
+										{
+											"type": "bold"
+										}
+									],
+									"text": "install"
+								},
+								{
+									"type": "text",
+									"text": " "
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:u3WfPBdW3By5HdxP_5A2X",
+			"index": "aW5Qr",
 			"typeName": "shape"
 		},
 		{
@@ -10777,6 +11292,48 @@
 			"typeName": "shape"
 		},
 		{
+			"x": 1622.792917291324,
+			"y": 2719.9217740694794,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:C92cglvi0cSNPbLnTooZ1",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 113.734375,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "pip / pip3"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:u3WfPBdW3By5HdxP_5A2X",
+			"index": "aP67j",
+			"typeName": "shape"
+		},
+		{
 			"x": 227.2081096205449,
 			"y": 566.238044977189,
 			"rotation": 0,
@@ -11124,6 +11681,66 @@
 			},
 			"parentId": "page:1aFfW5XzFoSpBNaUnPkcW",
 			"index": "aF20b",
+			"typeName": "shape"
+		},
+		{
+			"x": 209.6158818867473,
+			"y": 1084.4107646081197,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:LG9VOK_IDuyCL1dOGrDGb",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 227.90103149414062,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Dynamically Types"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "int x = 100"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:u3WfPBdW3By5HdxP_5A2X",
+			"index": "aEQmX",
 			"typeName": "shape"
 		},
 		{
@@ -12129,6 +12746,66 @@
 			"typeName": "shape"
 		},
 		{
+			"x": 418.4114578035145,
+			"y": 889.4856529103394,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:lqOgUDRjiyS24khiKsCFb",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 120.35546875,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Test Suits"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "QC"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:u3WfPBdW3By5HdxP_5A2X",
+			"index": "aDaqf",
+			"typeName": "shape"
+		},
+		{
 			"x": 1600.6238476159413,
 			"y": 1277.5824135310131,
 			"rotation": 0,
@@ -12432,6 +13109,78 @@
 			"typeName": "shape"
 		},
 		{
+			"x": 248.4700515535145,
+			"y": 727.0279607640381,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:s5v2JaH7rEikR--aNOFf6",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 305.3229064941406,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Python is the high level "
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "ML"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "DL"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:u3WfPBdW3By5HdxP_5A2X",
+			"index": "aAkZn",
+			"typeName": "shape"
+		},
+		{
 			"x": 725.6890043064435,
 			"y": 6539.203297812613,
 			"rotation": 0,
@@ -12646,6 +13395,59 @@
 			"typeName": "shape"
 		},
 		{
+			"x": 1602.017002754788,
+			"y": 3085.454076998323,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:APh7gEvxnOP2R-8fjqGJA",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 452.5885314941406,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"marks": [
+										{
+											"type": "link",
+											"attrs": {
+												"href": "https://www.python.org/downloads/",
+												"target": "_blank",
+												"rel": "noopener noreferrer nofollow",
+												"class": null
+											}
+										}
+									],
+									"text": "https://www.python.org/downloads/"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:u3WfPBdW3By5HdxP_5A2X",
+			"index": "aSSw2",
+			"typeName": "shape"
+		},
+		{
 			"x": 337.29925537109375,
 			"y": 6.651474952697754,
 			"rotation": 0,
@@ -12856,6 +13658,60 @@
 			},
 			"parentId": "page:epUq0qsRhNwj7bgi6ezrE",
 			"index": "a7uiX",
+			"typeName": "shape"
+		},
+		{
+			"x": 385.20180204179576,
+			"y": 780.0292730198975,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:O6IUEYWDE4CmupiIOrUNr",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 91.05207824707031,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "NLP"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Gen AI"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:u3WfPBdW3By5HdxP_5A2X",
+			"index": "aBuwz",
 			"typeName": "shape"
 		},
 		{
@@ -14222,6 +15078,48 @@
 			"typeName": "shape"
 		},
 		{
+			"x": 283.64583488967696,
+			"y": 1214.7102488610494,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:DnS6NIJaMbgBK75BYUbEX",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 254.3723907470703,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "String msg = “Hello”"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:u3WfPBdW3By5HdxP_5A2X",
+			"index": "aF8JE",
+			"typeName": "shape"
+		},
+		{
 			"x": 368.899169921875,
 			"y": 148.83897399902344,
 			"rotation": 0,
@@ -14335,6 +15233,84 @@
 			"name": "Page 7",
 			"index": "a77yU",
 			"typeName": "page"
+		},
+		{
+			"x": 843.9257487191101,
+			"y": 2047.4055191543384,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:STPRLi9QvaITigtZGOTzQ",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 135.23828125,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "DL"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "NLP"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Gen AI"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Agentic AI"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:u3WfPBdW3By5HdxP_5A2X",
+			"index": "aIZKA",
+			"typeName": "shape"
 		},
 		{
 			"x": 550.7495870961969,
@@ -14520,6 +15496,108 @@
 				"terminal": "end"
 			},
 			"typeName": "binding"
+		},
+		{
+			"x": 299.92838137679666,
+			"y": 1294.0657031337435,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:mfnp6iRiYSEEoim8lPbjb",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 550.1731567382812,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": ".py"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "IDE - Integrated Development Environment"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "VSCode (Visual Studio Code)"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Execute:"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "\t\t\tpython / python3"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:u3WfPBdW3By5HdxP_5A2X",
+			"index": "aGqjr",
+			"typeName": "shape"
 		},
 		{
 			"x": 240.33201599121094,
@@ -15340,6 +16418,84 @@
 			"typeName": "shape"
 		},
 		{
+			"x": 1744.3293569684051,
+			"y": 2451.1034248140154,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:kkIMUJpHd44bzhOzpUWbk",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 140.73306274414062,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "scikit-learn"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "pytorch"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "nltk"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:u3WfPBdW3By5HdxP_5A2X",
+			"index": "aN8hn",
+			"typeName": "shape"
+		},
+		{
 			"meta": {},
 			"id": "page:page",
 			"name": "Page 1",
@@ -15476,6 +16632,81 @@
 			"typeName": "page"
 		},
 		{
+			"x": 550.4817397594461,
+			"y": 2274.794838911959,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:FqcrbLKEB8_ck-VoRLpfV",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 231.2083282470703,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Dynamically Typed"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "demo"
+								},
+								{
+									"type": "text",
+									"marks": [
+										{
+											"type": "highlight"
+										}
+									],
+									"text": ".py"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:u3WfPBdW3By5HdxP_5A2X",
+			"index": "aJFmr",
+			"typeName": "shape"
+		},
+		{
 			"followingUserId": null,
 			"opacityForNextShape": 1,
 			"stylesForNextShape": {},
@@ -15492,8 +16723,8 @@
 			"screenBounds": {
 				"x": 0,
 				"y": 0,
-				"w": 1142.5,
-				"h": 439.1666564941406
+				"w": 867.5,
+				"h": 514.1666259765625
 			},
 			"insets": [
 				false,
@@ -15698,6 +16929,72 @@
 			},
 			"parentId": "page:1aFfW5XzFoSpBNaUnPkcW",
 			"index": "agiNb",
+			"typeName": "shape"
+		},
+		{
+			"x": 615.3059717681684,
+			"y": 2444.6288002067186,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:H82RR-L6wcP0gz7xHHFK-",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 304.4375,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "IDE - Visual Studio Code"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Microsoft"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Open Source IDE"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:u3WfPBdW3By5HdxP_5A2X",
+			"index": "aKN2A",
 			"typeName": "shape"
 		},
 		{
@@ -16690,6 +17987,72 @@
 			"typeName": "shape"
 		},
 		{
+			"x": 1568.2746761971068,
+			"y": 3161.8748794131966,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:UFAOEmsH5u6ox6M34oqMe",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 240.5442657470703,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "python  - -version"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "\t\t\t\t(or)"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "python3  - -version"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:u3WfPBdW3By5HdxP_5A2X",
+			"index": "aTt2f",
+			"typeName": "shape"
+		},
+		{
 			"x": 1084.9066328936174,
 			"y": 233.44725696687357,
 			"rotation": 0,
@@ -17101,6 +18464,120 @@
 			},
 			"parentId": "page:1aFfW5XzFoSpBNaUnPkcW",
 			"index": "as5Rf",
+			"typeName": "shape"
+		},
+		{
+			"x": 1480.6249367727196,
+			"y": 2413.323475870828,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:6xELFEXRcAZ0T-xZCInZ9",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 233.15493774414062,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "libraries / modules"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "numpy"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "pandas"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "matplotlib"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "seaborn"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:u3WfPBdW3By5HdxP_5A2X",
+			"index": "aMq0z",
 			"typeName": "shape"
 		},
 		{
@@ -18047,6 +19524,105 @@
 			"typeName": "shape"
 		},
 		{
+			"x": 534.2968522641406,
+			"y": 2585.501202536959,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:urIUI6W3iXEHTqg4XigE5",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 236.82681274414062,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "python / python3"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "> python "
+								},
+								{
+									"type": "text",
+									"marks": [
+										{
+											"type": "link",
+											"attrs": {
+												"href": "http://demo.py",
+												"target": "_blank",
+												"rel": "noopener noreferrer nofollow",
+												"class": null
+											}
+										}
+									],
+									"text": "demo.py"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "\t\t\t(or)"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "> python3 demo.py"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:u3WfPBdW3By5HdxP_5A2X",
+			"index": "aLeOM",
+			"typeName": "shape"
+		},
+		{
 			"x": 463.55791753972255,
 			"y": 5235.541248695712,
 			"rotation": 0,
@@ -18132,6 +19708,48 @@
 			},
 			"parentId": "page:n8f3lmixe8QWkNCBaqFa2",
 			"index": "aDoFv",
+			"typeName": "shape"
+		},
+		{
+			"x": 1398.2720822029662,
+			"y": 3021.1326919131966,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:_765mteA3MYGJrcF9ME5I",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 389.39190673828125,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "1) download and install python"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:u3WfPBdW3By5HdxP_5A2X",
+			"index": "aRLYn",
 			"typeName": "shape"
 		},
 		{
