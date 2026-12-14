@@ -126,5 +126,109 @@
 
 # Example - 11
 # Err
-def test(*param1, param2):
-    pass
+# def test(*param1, param2):
+#     pass
+
+
+# keyword - length parameters
+# ** used to create the keyword - length parameters
+# because of ** parameter converted to dictionary
+# we are able to pass "only one" keyword - length parameter
+# keyword - length parameter always "last" in parameters list
+
+# Example - 12
+# def test_func(**param1):
+#     print(param1)
+
+# test_func(name="std1",age=20,marks=90)
+
+# Example - 13
+# Err
+# def test_func(**param1,**param2):
+#     pass
+
+
+# Example-14
+# Err
+# def test_func(**param1,param2,param3):
+#     pass
+
+
+# Example - 15
+# param1 & param2 - normal parameters / positional parameters
+# param3 - tuple parameter / variable-length parameter
+# param4 - dictionary parameter / keyword - length parameter
+# def test_func(param1,param2,*param3,**param4):
+#     print(param1, param2, param3, param4)
+
+# test_func(100,200,300,400,500,num1=600,num2=700)
+
+
+# Example - 16
+# default parameters in functions
+# while defining the functions, we are initilizing parameters called as default parameters in functions
+# def addition(num1=200,num2=100):
+#     res = num1 + num2
+#     print(res)
+
+# addition()
+# addition(2000,1000)
+# addition(20000)
+# addition(num2=10000)
+# addition("Hello")
+
+
+# Example - 17
+# keyword parameters in functions
+# def addition(num1,num2):
+#     print(num1 + num2)
+
+# addition(num1=200, num2=100)
+# addition(num2=1000,num1=2000)
+# addition(100)     # Err
+# addition(num2=100)    # Err
+
+
+# Example - 18
+# param1 - positional / normal
+# param2 - default
+# param3 - tuple / variable length
+# param4 - dictionary / keuword length parameters
+# def test_func(param1,param2="Hello",*param3,**param4):
+#     print(param1, param2, param3, param4)
+
+# test_func()     # Err
+# test_func(100)
+# test_func(10,20,30,40,50,60,70,80,90,100,num1=110,num2=120)
+
+
+# Example - 19
+# "*" we can call keyword only argument sepearator
+# before positional separator, parameters may be either positional (or) keyword
+# after positional separator, parameters must be keyword parameters
+# def test_func(param1,*,param2,param3):
+#     print(param1, param2, param3)
+
+# test_func(100,param2=200,param3=300)
+# test_func(100,200,300)
+# test_func(100,param3=300,param2=200)
+# test_func(param1=100,param2=200,param3=300)
+
+
+# Example - 20
+# / - positional only separator
+# def test_func(param1,param2,/):
+#     print(param1, param2)
+
+# test_func(100,200)
+# test_func(param1=100,param2=200)      # Err
+# test_func(param1=100,200)               # Err
+# test_func(100,param2=200)             # Err
+
+
+# tuple
+# dictionary
+# default
+# keyword parameters
+# keyword only argument sepearator
+# positional only argument sepearator
