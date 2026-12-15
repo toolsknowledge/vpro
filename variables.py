@@ -80,3 +80,119 @@
 # str = "Hello"
 # res = "h" + str[1:]
 # print(res)
+
+
+
+# integer
+# whole numbers represenring integers
+# Example - 10
+# num1 = 200
+# num2 = 100
+# add = num1 + num2
+# print(f"Addition : {add}")
+# sub
+# mul
+# div
+# square of a num1
+# cube of a num2
+
+# Example - 11
+# num1 = 2
+# res = num1 ** 3
+# print(f"2 power 3 : {res}")
+
+
+# float
+# fractional numbers called as float
+# python & js
+# Example - 12
+# x = 0.1
+# y = 0.2
+# z = x + y
+# z = 0.30000000000000004
+# python & js are more accurate while adding fractional numbers
+# print(z)
+
+
+# bool
+# True & False (T - Should be Capital) (F Should be Capital)
+# bool is the child datatype of integer datatype
+# True - 1 & False - 0
+# Example - 13
+# flag = True
+# flag1 = False
+# res = "Agentic AI" if flag else "FDE"
+# print(res)
+
+# res1 = "Agentic AI" if flag1 else "FDE"
+# print(res1)
+
+
+# Example - 14
+# print(1 + True)
+# print(True + True)
+# print(True + 1 + False + True)
+# print(True / False)     # ZeroDivisionError
+# print(False / True)
+
+
+# Example - 15
+# type() is the predefined function, used to know the "datatype"
+# print( type("Hello") )      # <class 'str'>
+# print( type(100) )          # <class 'int'>
+# print( type(100.12345) )    # <class 'float'>
+# print( type(True) )         # <class 'bool'>
+# print( isinstance(1,int) )  # True
+# print( isinstance(True,int) ) # True
+
+
+# Example - 16
+# sep="", is the tokenizer between variables
+# sub1 = "gen ai"
+# sub2 = "agentic ai"
+# print(sub1, sub2,sep=" → ")
+
+
+# Example - 17
+# end is the tokenizer, used to see the result in single line
+# x = 200
+# y = 100
+# print(x, end=" ---> ")
+# print(y)
+
+
+# Example - 18
+# large number among two numbers
+# num1 = 200
+# num2 = 100
+# res = num1 if num1 > num2 else num2
+# print(res)
+
+
+# Example - 19
+# large number anong three
+# num1 = 100
+# num2 = 200
+# num3 = 300
+
+# res = num1 if (num1>num2) and (num1>num3) else num2 if (num2>num3) else num3
+# print(res)
+
+# String
+# int
+# float
+# bool
+# type()
+# isinstance()
+# sep=""
+# end=""
+
+# print(isinstance(10,str)) 
+
+# num = 12.34567
+# print(f"{num:.2f}")
+# # print(f"{num:.1f}")
+# print(format(num,".2f"))
+
+str = "python"
+print(str[1:5:3])         #ytho     # yh
