@@ -232,3 +232,74 @@
 # keyword parameters
 # keyword only argument sepearator
 # positional only argument sepearator
+
+
+# lambda functions
+# function without name called as lambda functions
+# "lambda" is the keyword, used to create lambda functions
+
+# Example - 21
+# x = lambda num1:num1*num1
+# res = x(2)
+# print(res)
+
+
+# write logic for cube of a number
+
+
+# Example-22
+# add = lambda num1,num2:num1+num2
+# res = add(200,100)
+# print(res)
+
+
+# add three numbers
+# subtraction
+# multiplication
+# division
+
+# Example - 23
+# max = lambda a,b: a if a>b else b
+# res = max(200,100)
+# print(res)
+
+# find max among three
+# find even/odd number
+
+
+# Example - 24
+# map() is the predefined function, used to manipulate either all list/tuple elements
+# res = list(map(lambda num1:num1*10,[1,2,3,4,5]))
+# print(res)
+
+
+# [100,200,300,400,500] - [1,2,3,4,5]
+
+
+# Example - 25
+# filter()
+# used to apply conditions on either list/tuple elements
+# res = tuple( filter(lambda num1:num1>=30,(10,20,30,40,50)) )
+# print(res)
+
+# display only even numbers Ex. (1,2,3,4,5)
+
+
+# Example - 26
+# reduce()
+# find the sum of either list / tuple elements
+# from functools import reduce
+# res = reduce(lambda num1,num2:num1+num2,[1,2,3,4,5])
+# print(res)
+
+
+# [100,200,300,400,500] --- (1,2,3,4,5) (map())
+# (1,2) -- filter()
+# 3 -- reduce()
+from functools import reduce
+res = int( reduce(lambda num1,num2:num1+num2,
+                  tuple( filter(lambda num1:num1<=2,
+                                tuple(map(lambda num1:num1/100,[100,200,300,400,500]))))))
+print(res)
+
+# (1,2,3,4,5) --map()-- [100,200,300,400,500] ---filter()--- (300,400,500) ---reduce()--- 1200.0 ---int()---1200
