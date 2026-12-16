@@ -297,10 +297,87 @@
 # (1,2) -- filter()
 # 3 -- reduce()
 # Example - 27
-from functools import reduce
-res = int( reduce(lambda num1,num2:num1+num2,
-                  tuple( filter(lambda num1:num1<=2,
-                                tuple(map(lambda num1:num1/100,[100,200,300,400,500]))))))
-print(res)
+# from functools import reduce
+# res = int( reduce(lambda num1,num2:num1+num2,
+#                   tuple( filter(lambda num1:num1<=2,
+#                                 tuple(map(lambda num1:num1/100,[100,200,300,400,500]))))))
+# print(res)
 
 # (1,2,3,4,5) --map()-- [100,200,300,400,500] ---filter()--- (300,400,500) ---reduce()--- 1200.0 ---int()---1200
+
+
+
+# Recurssive Functions
+# function calling itself called as Recursive Function
+# Example - 28
+# def count(n):              
+#     if n == 0:
+#         return
+#     print(n)
+#     count(n-1)
+
+# count(5)
+
+
+# Example - 29
+# def fibo(n):
+#     if n <= 1:
+#         return n
+#     return fibo(n-1) + fibo(n-2)
+
+# print( fibo(6) )
+
+# Generator functions
+# used to execute the code line by line
+# each line should start with "yield" keyword
+# to continue the execution with new lines we will use next() function
+# Example - 30
+# def verify_tickets():
+#     yield 1
+#     yield 2
+#     yield 3
+
+# v = verify_tickets()
+# print(next(v))
+# print(next(v))
+# print(next(v))
+# print(next(v))
+
+# for x in v:
+#     print(x)
+
+
+# nested function
+# including one function inside the another function called as nested function
+# Example-31
+# def outer():
+#     def inner():
+#         print("Hello")
+#     inner()                     # calling the inner func
+
+# outer()         # calling the outer function
+
+
+# Example - 32
+# func def
+# def test():
+#     a = 10
+#     b = 20
+#     c = a + b
+#     print(c)
+
+# x = test
+# x()
+
+# Example - 33
+# Closure - inner functions able to access the outer function data
+def outer():
+    message = "Hello"
+
+    def inner():
+        print(message)
+
+    return inner
+
+x = outer()
+x()
