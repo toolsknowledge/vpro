@@ -183,5 +183,151 @@
 # print(type(format(num,".1f")))
 
 
-str = "python"
-print( str[1:5:2] )        # yh
+# str = "python"
+# print( str[1:5:2] )        # yh
+
+
+# list
+# collection of "hetrogeneous" elements called as "list"
+# [] / list() constructor
+# mutable
+# list supports both "positive" and "negative" indexes
+# Example - 21
+# list1 = [10,20,30,40,50]
+# print(list1[0])             # 10
+# print(list1[-1])            # 50
+# print(list1[::2])           # [10, 30, 50]
+# print(list1[::3])           # [10, 40]
+# print(list1[::-1])          # [50, 40, 30, 20, 10]
+# print(list1[::-2])          # [50, 30, 10]
+# print(list1[::-3])          # [50, 20]
+# print(list1[0:2])           # 0 - included and 2 - excluded
+# print(list1[3:])
+# print(list1[-3:])
+
+
+# Example - 22
+# list2 = [1,10,100,1000,10000]
+# list2[0] = 2
+# print(list2)        # [2, 10, 100, 1000, 10000]
+
+# Example - 23
+# list3 = [10,50,20,40,30]
+# print( max(list3) )
+# print( min(list3) )
+# print( len(list3) )
+# print( sum(list3) )
+# print( sum(list3) / len(list3) )
+# x = sorted(list3)           # sorted() function is immutable function
+# print(x)                    # [10, 20, 30, 40, 50]
+# print(list3)                # [10, 50, 20, 40, 30]
+
+
+# Example - 24
+# list4 = [1,5,2,4,3]
+# list4.sort()            # sort() function is mutable
+# print(list4)            # [1, 2, 3, 4, 5]
+
+
+# differences between sorted() and sort()
+# """
+#         sorted()                        sort()
+#     global function                 related only lists
+#     immuable                        mutable
+# """
+
+# tuple
+# collection of "hetrogeneous" elements called as "tuple"
+# () / tuple() constructor
+# immutable
+# list supports both "positive" and "negative" indexes
+
+# Example - 25
+# t1 = (10,20,30,40,50)
+# print(t1[0])
+# Repeat All Operations like Example - 21
+
+
+# Example - 26
+# t2 = (10,20,30,40,50)
+# t2[0] = 100         # TypeError
+
+
+# Example - 27
+# t3 = (10,50,20,40,30)
+# max(), min(), len(), sum(), average(), sorted() Ref: Example - 23
+
+
+# Example - 28
+# import sys
+# list1 = [1,2,3,4,5]
+# t1 = (1,2,3,4,5)
+# print(sys.getsizeof(list1))     # 104
+# print(sys.getsizeof(t1))        # 80
+
+"""
+   list & tuple
+
+   list                                     tuple
+   ****************************************************
+   collection of hetrogeneous           collection of hetrogeneous elements
+   elements 
+
+   supports both positive/negative      supports both positive/negative indexes
+   indexes
+
+   [] / list()                          () / tuple()
+
+   mutable                              immutable
+
+   coupies more memory                  ocupies less memory
+"""
+
+
+# dictionary
+# representing data in the form of a key & value pairs
+# {} / dict() constructor
+# keys must be immutable
+# values must be mutable
+# Example - 29
+# d1 = {
+#     "frontend" : "ReactJS",
+#     "backend" : "FastAPI",
+#     "database" : "MongoDB"
+# }
+# print( d1.keys() )
+# print( d1.values() )
+# print( d1.items() )
+# print( d1["frontend"] )
+# FastAPI
+# MongoDB
+
+
+# Set
+# never allows duplicates
+# hetrogeneous
+# {} / set() constructor
+# unordered
+# wont supports indexes
+# Example - 30
+# s1 = {1,1,2,3}
+# print(s1)       # {1, 2, 3}         {1,3,2}
+
+# s2 = {1,True,1.0}
+# print(s2)           # {1}
+
+# s3 = {"VPro","VPro","vpro"}
+# print(s3)           # {'VPro', 'vpro'}
+
+
+# s4 = {}             # <class 'dict'>
+# print(type(s4))
+
+
+# s5 = set()
+# print(type(s5))         # <class 'set'>
+
+# Example - 31
+# None
+# emp = None
+# print(emp)
