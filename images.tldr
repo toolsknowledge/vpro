@@ -1037,6 +1037,50 @@
 			"typeName": "shape"
 		},
 		{
+			"x": 1954.8046175903764,
+			"y": 837.6887606779748,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:J4Ww4BQMI6v56TlVLYMO0",
+			"type": "arrow",
+			"props": {
+				"kind": "arc",
+				"elbowMidPoint": 0.5,
+				"dash": "draw",
+				"size": "m",
+				"fill": "none",
+				"color": "black",
+				"labelColor": "black",
+				"bend": 0,
+				"start": {
+					"x": 0,
+					"y": 0
+				},
+				"end": {
+					"x": 54.446624755859375,
+					"y": -0.211578369140625
+				},
+				"arrowheadStart": "none",
+				"arrowheadEnd": "arrow",
+				"richText": {
+					"type": "doc",
+					"content": [
+						{
+							"type": "paragraph"
+						}
+					]
+				},
+				"labelPosition": 0.5,
+				"font": "draw",
+				"scale": 1
+			},
+			"parentId": "page:xHOY8kX2yz1BU2rUzp2J7",
+			"index": "aGzvq",
+			"typeName": "shape"
+		},
+		{
 			"x": 744.6668591896698,
 			"y": 364.2903466533738,
 			"rotation": 0,
@@ -2121,6 +2165,66 @@
 			"typeName": "camera"
 		},
 		{
+			"x": 2159.518149084517,
+			"y": 608.3267993132287,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:2G3LOVJPl-1i8Bc1a9COk",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 253.72134399414062,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Not able to Interact"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "          Secured"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:xHOY8kX2yz1BU2rUzp2J7",
+			"index": "aCUEe",
+			"typeName": "shape"
+		},
+		{
 			"x": 2785.308050660067,
 			"y": 1835.4437199566087,
 			"rotation": 0,
@@ -2242,6 +2346,212 @@
 			},
 			"parentId": "page:P7Zaxuefrce7CEhdd8-4G",
 			"index": "a1HiI",
+			"typeName": "shape"
+		},
+		{
+			"x": 966.8879894349318,
+			"y": 380.9505073957982,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:xE4RuN5xyKl7ZsNEwAwce",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 449.91925048828125,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Module 3:"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "\t\t\t\t\tBackend"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "\t\t\t\t\t\t\t\tPython"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "bulletList",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "listItem",
+									"attrs": {
+										"dir": "auto"
+									},
+									"content": [
+										{
+											"type": "paragraph",
+											"attrs": {
+												"dir": "auto"
+											},
+											"content": [
+												{
+													"type": "text",
+													"text": "High level Programming language"
+												}
+											]
+										}
+									]
+								},
+								{
+									"type": "listItem",
+									"attrs": {
+										"dir": "auto"
+									},
+									"content": [
+										{
+											"type": "paragraph",
+											"attrs": {
+												"dir": "auto"
+											},
+											"content": [
+												{
+													"type": "text",
+													"text": "ML"
+												}
+											]
+										}
+									]
+								},
+								{
+									"type": "listItem",
+									"attrs": {
+										"dir": "auto"
+									},
+									"content": [
+										{
+											"type": "paragraph",
+											"attrs": {
+												"dir": "auto"
+											},
+											"content": [
+												{
+													"type": "text",
+													"text": "DL"
+												}
+											]
+										}
+									]
+								},
+								{
+									"type": "listItem",
+									"attrs": {
+										"dir": "auto"
+									},
+									"content": [
+										{
+											"type": "paragraph",
+											"attrs": {
+												"dir": "auto"
+											},
+											"content": [
+												{
+													"type": "text",
+													"text": "NLP"
+												}
+											]
+										}
+									]
+								},
+								{
+									"type": "listItem",
+									"attrs": {
+										"dir": "auto"
+									},
+									"content": [
+										{
+											"type": "paragraph",
+											"attrs": {
+												"dir": "auto"
+											},
+											"content": [
+												{
+													"type": "text",
+													"text": "Gen AI"
+												}
+											]
+										}
+									]
+								},
+								{
+									"type": "listItem",
+									"attrs": {
+										"dir": "auto"
+									},
+									"content": [
+										{
+											"type": "paragraph",
+											"attrs": {
+												"dir": "auto"
+											},
+											"content": [
+												{
+													"type": "text",
+													"text": "Agentic AI"
+												}
+											]
+										}
+									]
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:xHOY8kX2yz1BU2rUzp2J7",
+			"index": "a51Zb",
 			"typeName": "shape"
 		},
 		{
@@ -3380,6 +3690,48 @@
 			"typeName": "shape"
 		},
 		{
+			"x": 1914.4856173462358,
+			"y": 798.4797867933922,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:RHNPj3DMQaFe67jif_gCj",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 45.42708206176758,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "PUT"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:xHOY8kX2yz1BU2rUzp2J7",
+			"index": "aHySQ",
+			"typeName": "shape"
+		},
+		{
 			"x": 63.98111156953968,
 			"y": 6516.199820915843,
 			"rotation": 0,
@@ -3810,6 +4162,96 @@
 			"typeName": "shape"
 		},
 		{
+			"x": 271.89453125,
+			"y": 100.72590923309326,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:9yi6DtxJnb0fjUsM5aApU",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 384.8346252441406,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "FDE"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "****"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Forward Deployed Engineering"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "End to End Development"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:xHOY8kX2yz1BU2rUzp2J7",
+			"index": "a17QM",
+			"typeName": "shape"
+		},
+		{
 			"x": 268.5709533691406,
 			"y": 53.81401348114014,
 			"rotation": 0,
@@ -4069,6 +4511,50 @@
 			},
 			"parentId": "page:dBSsp2_aRb-rkCVPjxbbu",
 			"index": "ae05b",
+			"typeName": "shape"
+		},
+		{
+			"x": 2010.006430334517,
+			"y": 713.7629946867638,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:H9QVVpjIQz6t_iBydrYeM",
+			"type": "arrow",
+			"props": {
+				"kind": "arc",
+				"elbowMidPoint": 0.5,
+				"dash": "draw",
+				"size": "m",
+				"fill": "none",
+				"color": "black",
+				"labelColor": "black",
+				"bend": 0,
+				"start": {
+					"x": 0,
+					"y": 0
+				},
+				"end": {
+					"x": -64.09829711914062,
+					"y": 0.4296875
+				},
+				"arrowheadStart": "none",
+				"arrowheadEnd": "arrow",
+				"richText": {
+					"type": "doc",
+					"content": [
+						{
+							"type": "paragraph"
+						}
+					]
+				},
+				"labelPosition": 0.5,
+				"font": "draw",
+				"scale": 1
+			},
+			"parentId": "page:xHOY8kX2yz1BU2rUzp2J7",
+			"index": "aDf0v",
 			"typeName": "shape"
 		},
 		{
@@ -4544,6 +5030,50 @@
 			"typeName": "shape"
 		},
 		{
+			"x": 1948.1770235962358,
+			"y": 776.4517916838341,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:s1mQy4_GNgknv4uEBksXz",
+			"type": "arrow",
+			"props": {
+				"kind": "arc",
+				"elbowMidPoint": 0.5,
+				"dash": "draw",
+				"size": "m",
+				"fill": "none",
+				"color": "black",
+				"labelColor": "black",
+				"bend": 0,
+				"start": {
+					"x": 0,
+					"y": 0
+				},
+				"end": {
+					"x": 62.75390625,
+					"y": -4.137359619140625
+				},
+				"arrowheadStart": "none",
+				"arrowheadEnd": "arrow",
+				"richText": {
+					"type": "doc",
+					"content": [
+						{
+							"type": "paragraph"
+						}
+					]
+				},
+				"labelPosition": 0.5,
+				"font": "draw",
+				"scale": 1
+			},
+			"parentId": "page:xHOY8kX2yz1BU2rUzp2J7",
+			"index": "a7mjUl",
+			"typeName": "shape"
+		},
+		{
 			"meta": {},
 			"id": "binding:PEdCM2zPkXTIfICdWN2rE",
 			"type": "arrow",
@@ -4713,6 +5243,48 @@
 			},
 			"parentId": "page:u3WfPBdW3By5HdxP_5A2X",
 			"index": "a4jdI",
+			"typeName": "shape"
+		},
+		{
+			"x": 2161.3475822409046,
+			"y": 2065.188715179772,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:pMkjGmT4r0glWU6Jq9kTE",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 83.39582824707031,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Eraser"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:xHOY8kX2yz1BU2rUzp2J7",
+			"index": "aaKSA",
 			"typeName": "shape"
 		},
 		{
@@ -5816,6 +6388,13 @@
 			"typeName": "shape"
 		},
 		{
+			"meta": {},
+			"id": "page:xHOY8kX2yz1BU2rUzp2J7",
+			"name": "Page 24",
+			"index": "aOUhe",
+			"typeName": "page"
+		},
+		{
 			"x": 1992.6431492070358,
 			"y": 1635.0856505036363,
 			"rotation": 0,
@@ -6384,6 +6963,60 @@
 			},
 			"parentId": "page:G9MYar32wqYbvNagJD4_S",
 			"index": "a6h82",
+			"typeName": "shape"
+		},
+		{
+			"x": 355.09112677971507,
+			"y": 1134.4465723435096,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:UkStafANMnHi6ilHpsI3F",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 245.04296875,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Module 5:"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "\t\t\t\t\t\t\tDataBases"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:xHOY8kX2yz1BU2rUzp2J7",
+			"index": "aLAD2",
 			"typeName": "shape"
 		},
 		{
@@ -7042,6 +7675,144 @@
 			},
 			"parentId": "page:u3WfPBdW3By5HdxP_5A2X",
 			"index": "aUvN2",
+			"typeName": "shape"
+		},
+		{
+			"x": 1425.5403090318068,
+			"y": 1822.8384755386353,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:cjH4HHblADxKTKQSZRK_7",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 206.20181274414062,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "FDE"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Agentic AI Engg"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Cloud Engg"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Support"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "—-"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "—-"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "—-"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:xHOY8kX2yz1BU2rUzp2J7",
+			"index": "aXVU5",
 			"typeName": "shape"
 		},
 		{
@@ -9707,9 +10478,9 @@
 			"typeName": "shape"
 		},
 		{
-			"x": -1074.1666239831234,
-			"y": -1627.4999353289652,
-			"z": 1,
+			"x": 1898.9512518383171,
+			"y": 384.88871780217954,
+			"z": 0.14170169264996935,
 			"meta": {},
 			"id": "camera:page:P7Zaxuefrce7CEhdd8-4G",
 			"typeName": "camera"
@@ -10740,6 +11511,48 @@
 			"typeName": "shape"
 		},
 		{
+			"x": 237.30467709567813,
+			"y": 340.6314892437723,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:o80d9PJxODpaXHEOSsmia",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 583.8645629882812,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Product Requirements. —- Product Deployment"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:xHOY8kX2yz1BU2rUzp2J7",
+			"index": "a2eib",
+			"typeName": "shape"
+		},
+		{
 			"x": 582.5520707258476,
 			"y": 1532.763612376312,
 			"rotation": 0,
@@ -10888,6 +11701,24 @@
 			"parentId": "page:1aFfW5XzFoSpBNaUnPkcW",
 			"index": "aGPUN",
 			"typeName": "shape"
+		},
+		{
+			"meta": {},
+			"id": "binding:Q8JN6m9CuRlT-4VSnGWCY",
+			"type": "arrow",
+			"fromId": "shape:s1mQy4_GNgknv4uEBksXz",
+			"toId": "shape:OvbSrRqm-r0Rmia_mv66v",
+			"props": {
+				"isPrecise": true,
+				"isExact": false,
+				"normalizedAnchor": {
+					"x": 0.011092060769833614,
+					"y": 0.47646060860583456
+				},
+				"snap": "none",
+				"terminal": "end"
+			},
+			"typeName": "binding"
 		},
 		{
 			"x": -2897.581777462803,
@@ -15042,6 +15873,114 @@
 			"typeName": "shape"
 		},
 		{
+			"x": 1583.001235047979,
+			"y": 1108.1477445960086,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:p8zNzYhOFK3StXYkyxaNp",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 161.06509399414062,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Module 7:"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "\t\t\t\t\tCloud "
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "1) AWS"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "2) Azure"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "3) GCP"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:xHOY8kX2yz1BU2rUzp2J7",
+			"index": "aO2R6",
+			"typeName": "shape"
+		},
+		{
 			"x": 722.7538846775373,
 			"y": 6652.321797568472,
 			"rotation": 0,
@@ -15499,6 +16438,174 @@
 			},
 			"parentId": "page:IIVjjSjTobRGJ7288-CYk",
 			"index": "a22Oj",
+			"typeName": "shape"
+		},
+		{
+			"x": 114.8828024930424,
+			"y": 397.8092446857032,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:HUrwT-S02KehSMshf6LRp",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 602.5689697265625,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Content"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "********"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Module 1:"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "\t\t\t\t\tRequirements Geathering"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "\t\t\t\t\t\t\tBRD - Business Requirement Document"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "\t\t\t\t\t\t\tSRD - Software Requirement Document"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "\t\t\t\t\t\t\tUML - Unified Modeling Language"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "\t\t\t\t\t\t\t\t\t\t\t\tclass diagram"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "\t\t\t\t\t\t\t\t\t\t\t\tusecase"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "\t\t\t\t\t\t\t\t\t\t\t\tactivity"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "\t\t\t\t\t\t\t\t\t\t\t\tflow"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:xHOY8kX2yz1BU2rUzp2J7",
+			"index": "a3HBv",
 			"typeName": "shape"
 		},
 		{
@@ -15970,6 +17077,50 @@
 			},
 			"parentId": "page:dBSsp2_aRb-rkCVPjxbbu",
 			"index": "aCR1X",
+			"typeName": "shape"
+		},
+		{
+			"x": 1936.9465548462358,
+			"y": 901.9661044279748,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:-EJtE21JPDIRnA539Lrts",
+			"type": "arrow",
+			"props": {
+				"kind": "arc",
+				"elbowMidPoint": 0.5,
+				"dash": "draw",
+				"size": "m",
+				"fill": "none",
+				"color": "black",
+				"labelColor": "black",
+				"bend": 0,
+				"start": {
+					"x": 0,
+					"y": 0
+				},
+				"end": {
+					"x": 72.060546875,
+					"y": -0.263671875
+				},
+				"arrowheadStart": "none",
+				"arrowheadEnd": "arrow",
+				"richText": {
+					"type": "doc",
+					"content": [
+						{
+							"type": "paragraph"
+						}
+					]
+				},
+				"labelPosition": 0.5,
+				"font": "draw",
+				"scale": 1
+			},
+			"parentId": "page:xHOY8kX2yz1BU2rUzp2J7",
+			"index": "aIFLI",
 			"typeName": "shape"
 		},
 		{
@@ -16533,6 +17684,108 @@
 			"typeName": "shape"
 		},
 		{
+			"x": -63.763014144368015,
+			"y": 1167.9687166213998,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:Yqa2jNWOUZTvOUM-feXFH",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 263.92315673828125,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Module 4:"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "\t\t\tFastAPI (Python)"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "\t\t\t\t\tGET"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "\t\t\t\t\tPOST"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "\t\t\t\t\tPUT"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "\t\t\t\t\tDELETE"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:xHOY8kX2yz1BU2rUzp2J7",
+			"index": "aKBoE",
+			"typeName": "shape"
+		},
+		{
 			"x": 1602.486917749604,
 			"y": 1555.5652559675532,
 			"rotation": 0,
@@ -16562,6 +17815,84 @@
 			},
 			"parentId": "page:xs5TzJWyvFQFZA1tMi_KS",
 			"index": "aP5GI",
+			"typeName": "shape"
+		},
+		{
+			"x": 1686.6666018433061,
+			"y": 590.4459427992516,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:u_-kMk2il5EoPAGKQciJA",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 150.5247344970703,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Frontend"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Interact"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Not Secured"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:xHOY8kX2yz1BU2rUzp2J7",
+			"index": "aBsyQ",
 			"typeName": "shape"
 		},
 		{
@@ -16604,6 +17935,48 @@
 			},
 			"parentId": "page:G9MYar32wqYbvNagJD4_S",
 			"index": "aHUbF",
+			"typeName": "shape"
+		},
+		{
+			"x": 2188.5936759909046,
+			"y": 1909.342371185631,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:wdSCoBOHJIBng5YXtmNtI",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 409.5546875,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "NotebookLLM / ChatGPT / Claude"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:xHOY8kX2yz1BU2rUzp2J7",
+			"index": "ab3JX",
 			"typeName": "shape"
 		},
 		{
@@ -16750,6 +18123,48 @@
 			},
 			"parentId": "page:P7Zaxuefrce7CEhdd8-4G",
 			"index": "a3wU9",
+			"typeName": "shape"
+		},
+		{
+			"x": 2184.850163645219,
+			"y": 1752.617131670326,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:W32RStyMOaJOuQsuCt1Kz",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 145.34243774414062,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "LMS - 1year"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:xHOY8kX2yz1BU2rUzp2J7",
+			"index": "aWFbX",
 			"typeName": "shape"
 		},
 		{
@@ -17045,6 +18460,78 @@
 			"typeName": "shape"
 		},
 		{
+			"x": 2297.656159725461,
+			"y": 2143.837808867307,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:lW0PDbJ67tT7GXfFGGxJa",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 208.09634399414062,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Multiple Batches"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "2 months"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						}
+					]
+				}
+			},
+			"parentId": "page:xHOY8kX2yz1BU2rUzp2J7",
+			"index": "acfmj",
+			"typeName": "shape"
+		},
+		{
 			"x": 1195.6596820288241,
 			"y": 1235.2701323120714,
 			"rotation": 0,
@@ -17329,6 +18816,126 @@
 			"typeName": "camera"
 		},
 		{
+			"x": 12.480463908778063,
+			"y": 838.6783560713137,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:CUp9qJMbtRa0s57gRX4jN",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 408.578125,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Module 2:"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "\t\t\t\t\tFrontend"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "\t\t\t\t\t\t\tReactJS"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "\t\t\t\t\t\t\t\t\tScratch"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "\t\t\t\t\t\tUI Appln"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "\t\t\t\t\t\tfacebook"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "\t\t\t\t\t\tReusable UI Components"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:xHOY8kX2yz1BU2rUzp2J7",
+			"index": "a4SqI",
+			"typeName": "shape"
+		},
+		{
 			"x": 33.772796630859375,
 			"y": 24.842662811279297,
 			"rotation": 0,
@@ -17517,6 +19124,48 @@
 			},
 			"parentId": "page:G9MYar32wqYbvNagJD4_S",
 			"index": "aDucf",
+			"typeName": "shape"
+		},
+		{
+			"x": 2032.5324923462358,
+			"y": 593.2844819227868,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:82oUmAisP0DbJ1gXd8pu7",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 105.08853912353516,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Backend"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:xHOY8kX2yz1BU2rUzp2J7",
+			"index": "a8WBI",
 			"typeName": "shape"
 		},
 		{
@@ -18208,6 +19857,126 @@
 			},
 			"parentId": "page:1aFfW5XzFoSpBNaUnPkcW",
 			"index": "aHbslG",
+			"typeName": "shape"
+		},
+		{
+			"x": 2156.790295508175,
+			"y": 1321.868438018699,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:clONz-idvcjCaXeHwDUMe",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 274.8932189941406,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Module 9:"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "\t\t\t\tMonitoring Tools"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "\t\t\t\t"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "\t\t\t\tGraphana"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "\t\t\t\tPromotheus"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "\t\t\t\tTelemetry"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "\t\t\t\tBruno"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:xHOY8kX2yz1BU2rUzp2J7",
+			"index": "aReKv",
 			"typeName": "shape"
 		},
 		{
@@ -20410,6 +22179,144 @@
 			"typeName": "shape"
 		},
 		{
+			"x": 465.3320273756981,
+			"y": 1222.4446033504287,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:SI7A9JGHsMj5dABx2JzE9",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 250.67446899414062,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "1) SQL DataBases"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "\t\t\t\t\t\tPostgress"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "2) NoSQL DataBases"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "\t\t\t\t\t\tMongoDB"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "3) VectorDBS"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "\t\t\t\t\t\tChromaDB"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "\t\t\t\t\t\tFAISS"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "\t\t\t\t\t\tPINECONE"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "\t\t\t\t\t\tpgvector"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:xHOY8kX2yz1BU2rUzp2J7",
+			"index": "aMHH2",
+			"typeName": "shape"
+		},
+		{
 			"x": 1600.6238476159413,
 			"y": 1277.5824135310131,
 			"rotation": 0,
@@ -21265,6 +23172,78 @@
 			"typeName": "shape"
 		},
 		{
+			"x": 1735.2929102381095,
+			"y": 1402.1581491960483,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:sfCdhvP1ilzjV34Us90h_",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 287.10675048828125,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Module 8:"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "\t\t\t\tTesting"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Playwright Framework"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:xHOY8kX2yz1BU2rUzp2J7",
+			"index": "aQuKj",
+			"typeName": "shape"
+		},
+		{
 			"x": -45.220267683266314,
 			"y": 2775.119242013598,
 			"rotation": 0,
@@ -21423,6 +23402,21 @@
 			"meta": {},
 			"id": "instance_page_state:page:xs5TzJWyvFQFZA1tMi_KS",
 			"pageId": "page:xs5TzJWyvFQFZA1tMi_KS",
+			"typeName": "instance_page_state"
+		},
+		{
+			"editingShapeId": "shape:lW0PDbJ67tT7GXfFGGxJa",
+			"croppingShapeId": null,
+			"selectedShapeIds": [
+				"shape:lW0PDbJ67tT7GXfFGGxJa"
+			],
+			"hoveredShapeId": "shape:lW0PDbJ67tT7GXfFGGxJa",
+			"erasingShapeIds": [],
+			"hintingShapeIds": [],
+			"focusedGroupId": null,
+			"meta": {},
+			"id": "instance_page_state:page:xHOY8kX2yz1BU2rUzp2J7",
+			"pageId": "page:xHOY8kX2yz1BU2rUzp2J7",
 			"typeName": "instance_page_state"
 		},
 		{
@@ -22563,6 +24557,264 @@
 			"typeName": "shape"
 		},
 		{
+			"x": 1934.537680334517,
+			"y": 671.0448960463219,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:Kf9tOh1BBHT8n6qmQDwsl",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 50.440101623535156,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "GET"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:xHOY8kX2yz1BU2rUzp2J7",
+			"index": "aEOME",
+			"typeName": "shape"
+		},
+		{
+			"x": 864.8567398322964,
+			"y": 1042.5097237957884,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:S4yNKQexuv3q_3Ov3BVSD",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 493.98828125,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Module 6:"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "\t\t\t\t\tFullStack AI"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "LLM (Large Language Model)"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "RAG (Retrival Augumented Generation)"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "10 RAGS"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Frameworks:"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "\t\t\t\t\tLangChain"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "\t\t\t\t\tLangGraph"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Single Agent Development"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Multi Agent Development"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Security Guardrails"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "RAGAS"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:xHOY8kX2yz1BU2rUzp2J7",
+			"index": "aNmh2",
+			"typeName": "shape"
+		},
+		{
 			"x": 631.5212353743899,
 			"y": 3392.8167010170396,
 			"rotation": 0,
@@ -23192,6 +25444,45 @@
 			},
 			"parentId": "page:uM_BKO9GQQ8gJA5gFiP3N",
 			"index": "a2JXz",
+			"typeName": "shape"
+		},
+		{
+			"x": 1682.2981173462358,
+			"y": 630.4817446867638,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:J877dun9A4-0LKtHlhrJv",
+			"type": "geo",
+			"props": {
+				"w": 184.04946899414062,
+				"h": 311.3737030029297,
+				"geo": "rectangle",
+				"dash": "draw",
+				"growY": 0,
+				"url": "",
+				"scale": 1,
+				"flipX": false,
+				"flipY": false,
+				"color": "black",
+				"labelColor": "black",
+				"fill": "none",
+				"size": "m",
+				"font": "draw",
+				"align": "middle",
+				"verticalAlign": "middle",
+				"richText": {
+					"type": "doc",
+					"content": [
+						{
+							"type": "paragraph"
+						}
+					]
+				}
+			},
+			"parentId": "page:xHOY8kX2yz1BU2rUzp2J7",
+			"index": "aAPeM",
 			"typeName": "shape"
 		},
 		{
@@ -25270,6 +27561,48 @@
 			"typeName": "shape"
 		},
 		{
+			"x": 1768.3072164522303,
+			"y": 1218.9648060997376,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:_ISd0xZ2vt6msw2kljwL2",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 350.8502502441406,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Github, Jenkins, Docker, kn8"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:xHOY8kX2yz1BU2rUzp2J7",
+			"index": "aPV3j",
+			"typeName": "shape"
+		},
+		{
 			"x": 1040.223486155273,
 			"y": 324.03970028404893,
 			"rotation": 0,
@@ -26510,6 +28843,102 @@
 			"typeName": "shape"
 		},
 		{
+			"x": 395.02602603038105,
+			"y": 2048.505778014667,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:LTYlFqx5hTfn5GSaj3J-V",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 233.0637969970703,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Ex."
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "\t\t\t\tPython"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "\t\t\t\t\t\t\tIntro"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "\t\t\t\t\t\t\tVariables"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "\t\t\t\t\t\t\tFunctions"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:xHOY8kX2yz1BU2rUzp2J7",
+			"index": "aSuLU",
+			"typeName": "shape"
+		},
+		{
 			"x": 43.04556189201528,
 			"y": 3483.1433116716335,
 			"rotation": 0,
@@ -26772,6 +29201,14 @@
 			"parentId": "page:vOmKya-0MsCnytcmwzbbW",
 			"index": "aMAmI",
 			"typeName": "shape"
+		},
+		{
+			"x": -2015.8332532313202,
+			"y": -1937.4999230106785,
+			"z": 1,
+			"meta": {},
+			"id": "camera:page:xHOY8kX2yz1BU2rUzp2J7",
+			"typeName": "camera"
 		},
 		{
 			"x": 583.5221312774555,
@@ -27055,12 +29492,12 @@
 			"followingUserId": null,
 			"opacityForNextShape": 1,
 			"stylesForNextShape": {
-				"tldraw:color": "red"
+				"tldraw:geo": "rectangle"
 			},
 			"brush": null,
 			"scribbles": [],
 			"cursor": {
-				"type": "cross",
+				"type": "default",
 				"rotation": 0
 			},
 			"isFocusMode": false,
@@ -27071,7 +29508,7 @@
 				"x": 0,
 				"y": 0,
 				"w": 1142.5,
-				"h": 380.83331298828125
+				"h": 571.6666259765625
 			},
 			"insets": [
 				false,
@@ -27096,7 +29533,7 @@
 			"duplicateProps": null,
 			"cameraState": "idle",
 			"id": "instance:instance",
-			"currentPageId": "page:P7Zaxuefrce7CEhdd8-4G",
+			"currentPageId": "page:xHOY8kX2yz1BU2rUzp2J7",
 			"typeName": "instance"
 		},
 		{
@@ -27773,6 +30210,120 @@
 			"typeName": "shape"
 		},
 		{
+			"x": 840.4166500104799,
+			"y": 2060.169194506281,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:T6vA3j_AnSZDyOFzL4oIu",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 481.14971923828125,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Topic : Variables"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Video"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "MCQS            Previous Company Papers"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Faqs"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Coding Challenges"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:xHOY8kX2yz1BU2rUzp2J7",
+			"index": "aTbNj",
+			"typeName": "shape"
+		},
+		{
 			"x": 790.2994412128583,
 			"y": 361.0622659745044,
 			"rotation": 0,
@@ -28058,6 +30609,102 @@
 			"typeName": "shape"
 		},
 		{
+			"x": 2013.7043500741358,
+			"y": 1833.4341737098257,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:11EDlQvID2cXWwcO7e7ZK",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 115.9609375,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Customer"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Collect"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "BRD"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "SRD"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:xHOY8kX2yz1BU2rUzp2J7",
+			"index": "aYeSX",
+			"typeName": "shape"
+		},
+		{
 			"x": 1398.5405116290983,
 			"y": 1282.3133156796353,
 			"rotation": 0,
@@ -28217,6 +30864,132 @@
 			},
 			"parentId": "page:ZpCqa5neL8A7ws3frSRJQ",
 			"index": "aNOUP",
+			"typeName": "shape"
+		},
+		{
+			"x": 1211.75778090954,
+			"y": 591.9107947945599,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:OH7TJ9PPnX2lY8X5XxiBR",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 240.18618774414062,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "numpy"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "pandas"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "matplotlib"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "seaborn"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Exception Handling"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "—-"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "—-"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "—-"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:xHOY8kX2yz1BU2rUzp2J7",
+			"index": "a6PAr",
 			"typeName": "shape"
 		},
 		{
@@ -29264,6 +32037,90 @@
 			"typeName": "shape"
 		},
 		{
+			"x": 345.98307056559395,
+			"y": 2354.8404048217735,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:arIwy7m-rS74Qnxt8HK_n",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 228.74087524414062,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "120"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Faqs"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "MCQ"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Coding Challenges"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:xHOY8kX2yz1BU2rUzp2J7",
+			"index": "aU9Sf",
+			"typeName": "shape"
+		},
+		{
 			"x": 280.5184276501344,
 			"y": 1827.4359245598284,
 			"rotation": 0,
@@ -29453,6 +32310,102 @@
 			},
 			"parentId": "page:ZpCqa5neL8A7ws3frSRJQ",
 			"index": "aQJsM",
+			"typeName": "shape"
+		},
+		{
+			"x": 2048.561117834517,
+			"y": 650.4654740492516,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:akYWI3nSP5804Kqul3UBy",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 214.5286407470703,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Java"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "dotnet"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "FastAPI (Python)"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "NodeJS"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:xHOY8kX2yz1BU2rUzp2J7",
+			"index": "a9bej",
 			"typeName": "shape"
 		},
 		{
@@ -29996,6 +32949,54 @@
 			"typeName": "shape"
 		},
 		{
+			"x": 2177.9621631569375,
+			"y": 1681.0188145240247,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:-AI87HZ68I0MJZL0EIWOd",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 187.2890625,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Add - on batch"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						}
+					]
+				}
+			},
+			"parentId": "page:xHOY8kX2yz1BU2rUzp2J7",
+			"index": "aVeT6",
+			"typeName": "shape"
+		},
+		{
 			"x": 920.8495984474823,
 			"y": 304.226331264885,
 			"rotation": 0,
@@ -30035,6 +33036,48 @@
 			},
 			"parentId": "page:1kXX_XvTO5_3W7A1x55Hv",
 			"index": "aJwFU",
+			"typeName": "shape"
+		},
+		{
+			"x": 1916.080649084517,
+			"y": 861.5266617933922,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:pFHReahKE6BHANfDCmi_w",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 91.12369537353516,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "DELETE"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:xHOY8kX2yz1BU2rUzp2J7",
+			"index": "aJsHA",
 			"typeName": "shape"
 		},
 		{
@@ -31051,6 +34094,48 @@
 			},
 			"parentId": "page:rNuBKPjvbSfJ-RQea8ypj",
 			"index": "a948U",
+			"typeName": "shape"
+		},
+		{
+			"x": 2145.4035729832167,
+			"y": 1989.2186653150554,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:E9UoJ5lYWXMjKdAtiCBlk",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 52.86848831176758,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "UML"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:xHOY8kX2yz1BU2rUzp2J7",
+			"index": "aZ8Cj",
 			"typeName": "shape"
 		},
 		{
@@ -32086,6 +35171,45 @@
 			"typeName": "camera"
 		},
 		{
+			"x": 2011.5428988403764,
+			"y": 638.2551821867638,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:OvbSrRqm-r0Rmia_mv66v",
+			"type": "geo",
+			"props": {
+				"w": 193.10543823242188,
+				"h": 288.0533905029297,
+				"geo": "rectangle",
+				"dash": "draw",
+				"growY": 0,
+				"url": "",
+				"scale": 1,
+				"flipX": false,
+				"flipY": false,
+				"color": "black",
+				"labelColor": "black",
+				"fill": "none",
+				"size": "m",
+				"font": "draw",
+				"align": "middle",
+				"verticalAlign": "middle",
+				"richText": {
+					"type": "doc",
+					"content": [
+						{
+							"type": "paragraph"
+						}
+					]
+				}
+			},
+			"parentId": "page:xHOY8kX2yz1BU2rUzp2J7",
+			"index": "a7QZ2",
+			"typeName": "shape"
+		},
+		{
 			"x": -2674.5655495222677,
 			"y": 1384.9168889989462,
 			"rotation": 0,
@@ -32263,6 +35387,48 @@
 			},
 			"parentId": "page:1aFfW5XzFoSpBNaUnPkcW",
 			"index": "adFtv",
+			"typeName": "shape"
+		},
+		{
+			"x": 1931.393149084517,
+			"y": 737.3730210463219,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:Uz6oHzs27VoFbbDJgeaLL",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 59.756507873535156,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "POST"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:xHOY8kX2yz1BU2rUzp2J7",
+			"index": "aFzsk",
 			"typeName": "shape"
 		},
 		{
